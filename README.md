@@ -85,6 +85,14 @@ python app.py
 
 ---
 
+## Dataset
+
+The model was trained using a phishing URL dataset from Kaggle.
+
+The dataset is not included in this repository. To retrain the model, download an equivalent phishing URL dataset and place it in the project directory.
+
+---
+
 ## Machine Learning Model
 
 - **Model:** Random Forest Classifier
